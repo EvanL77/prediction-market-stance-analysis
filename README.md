@@ -14,6 +14,10 @@ A local AI model (Gemma 4 12B) labels each comment YES, NO or NEUTRAL. The label
 
 It builds on my COM 328 project (market sentiment text classification) and on related work by Mbrice (stance detection in prediction-market comments), Pei et al. (StakeBench) and Deleep et al. ("How Wise Is The Crowd?").
 
+## Method
+
+![Method: Polymarket comments are hand labeled (627) and labeled by a local LLM (6,587), validated against each other, then compared with the market price week by week](images/method.png)
+
 ## Main results
 
 | | TikTok ban | Fed Sept 2025 cut | Trump Bitcoin reserve |
