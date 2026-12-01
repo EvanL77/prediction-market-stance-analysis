@@ -28,6 +28,22 @@ It builds on my COM 328 project (market sentiment text classification) and on re
 - Stance changes do not clearly come before price changes.
 - No clear herding after big price jumps (but only 1 or 2 jumps per market).
 
+### Weekly comment YES share vs market price
+
+Blue is the market's price of YES. Orange is the share of YES among comments that took a side, with the shaded band showing its uncertainty. Bars show comments per week.
+
+**Fed rate cut, September 2025**
+
+![Fed weekly comment YES share vs market price](images/fed_weekly.png)
+
+**TikTok ban** (the last five weeks before the Jan 17, 2025 ruling)
+
+![TikTok weekly comment YES share vs market price](images/tiktok_weekly.png)
+
+**Trump Bitcoin reserve**
+
+![Bitcoin reserve weekly comment YES share vs market price](images/btc_reserve_weekly.png)
+
 The notebook has the full results and the secondary questions (lead/lag, divergence, convergence, herding).
 
 ## Run it
@@ -72,6 +88,7 @@ Locked settings: `gemma4:12b`, prompt v4 (`data/prompt/stance_prompt_v4.txt`, sh
 | `data/prices/` | Hourly Polymarket price histories (JSON, unix time in UTC), plus TikTok's weekly last-trade prices. |
 | `data/prompt/` | The exact prompt sent to the model. |
 | `outputs/` | Tables (CSV) and charts (PNG) the notebook writes. |
+| `images/` | Charts used in this README (from the final presentation). |
 
 Label coding: YES / NO / NEUTRAL. On the labeling sheets 1 = YES, 2 = NO, 0 = NEUTRAL.
 
