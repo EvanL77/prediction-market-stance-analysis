@@ -1,0 +1,11 @@
+test,horizon_days,slope,r,p_value,n
+stance change -> later price change,1,0.0217,0.1225,0.4069,48
+price change -> later stance change,1,-1.023,-0.1885,0.1994,48
+stance change -> later price change,2,0.0027,0.0096,0.9488,47
+price change -> later stance change,2,-1.4001,-0.2201,0.1371,47
+stance change -> later price change,3,0.0074,0.0251,0.8687,46
+price change -> later stance change,3,1.1997,0.1938,0.197,46
+stance change -> later price change,5,0.0146,0.0441,0.7764,44
+price change -> later stance change,5,-0.039,-0.0056,0.9713,44
+stance change -> later price change,7,0.0128,0.035,0.8258,42
+price change -> later stance change,7,1.6769,0.2526,0.1065,42

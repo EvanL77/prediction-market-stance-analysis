@@ -1,0 +1,5 @@
+series,n,adf_stat,p_value
+YES share (level),50,-2.6456,0.0839
+price (level),50,-2.3225,0.1648
+YES share (daily change),49,-7.6216,0.0
+price (daily change),49,-6.3146,0.0

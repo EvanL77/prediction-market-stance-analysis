@@ -1,0 +1,6 @@
+table,min_sided,n,measure,pearson,spearman
+weekly,0,26,levels,0.251,0.359
+daily,0,144,levels,0.277,0.2956
+daily,10,44,levels,0.2718,0.2384
+daily,20,22,levels,0.0153,-0.0672
+daily,0,104,changes,-0.1095,-0.1294

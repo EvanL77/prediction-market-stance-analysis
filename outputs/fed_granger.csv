@@ -1,0 +1,7 @@
+direction,lag_days,F,p_value,n
+stance -> price,1,0.78,0.3818,49
+stance -> price,2,1.4246,0.252,49
+stance -> price,3,1.1724,0.3326,49
+price -> stance,1,1.987,0.1655,49
+price -> stance,2,1.1426,0.3287,49
+price -> stance,3,5.9971,0.0018,49

@@ -1,0 +1,37 @@
+result,recomputed,reported,match
+TikTok: model macro F1 (177),0.701,0.701,yes
+TikTok: model kappa (177),0.555,0.555,yes
+Fed: model macro F1 (230),0.71,0.71,yes
+Fed: model macro F1 (random 165),0.683,0.683,yes
+BTC: model macro F1 (220),0.678,0.678,yes
+BTC: model macro F1 (random 150),0.665,0.665,yes
+BTC: model kappa (220),0.523,0.523,yes
+Fed: comments,2410,2410,yes
+Fed: YES / NO / NEUTRAL,700/776/934,700/776/934,yes
+Fed: comment YES share,0.474,0.474,yes
+Fed: mean P(cut),0.837,0.837,yes
+Fed: corrected YES share,0.42,0.42,yes
+Fed: weekly r (levels),0.177,0.177,yes
+Fed: daily r (levels),0.08,0.08,yes
+"Fed: Granger price->stance lag 3, p",0.002,0.002,yes
+Fed: 10+ sided days with |gap| >= 20 pts,0.82,0.82,yes
+Fed: gap 28+ days out,0.32,0.32,yes
+Fed: gap 0-3 days out,0.54,0.54,yes
+Fed: 10+ pt price jumps,2,2,yes
+BTC: comments,3447,3447,yes
+BTC: YES / NO / NEUTRAL,1207/782/1458,1207/782/1458,yes
+BTC: comment YES share,0.607,0.607,yes
+BTC: mean P(YES),0.228,0.228,yes
+BTC: corrected YES share,0.754,0.754,yes
+BTC: weekly r (levels),0.251,0.251,yes
+BTC: daily r (levels),0.277,0.277,yes
+BTC: gap 0-3 days out,-0.54,-0.54,yes
+BTC: 10+ pt price jumps,2,2,yes
+TikTok: comments (full run),730,730,yes
+TikTok: YES / NO / NEUTRAL,203/268/259,203/268/259,yes
+TikTok: comment YES share,0.431,0.431,yes
+TikTok: mean P(ban),0.278,0.278,yes
+TikTok: 10+ pt price jumps,1,1,yes
+TikTok: YES share Dec 15-29 (audited),0.561,0.561,yes
+TikTok: price benchmark Dec 15-29,0.34,0.34,yes
+TikTok: binomial p (audited),0.0007,0.0007,yes

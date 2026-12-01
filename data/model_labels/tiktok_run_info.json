@@ -1,0 +1,20 @@
+{
+  "market": "tiktok",
+  "model": "gemma4:12b",
+  "model_digest": "c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6",
+  "ollama": "ollama version is 0.40.13",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096
+  },
+  "think": false,
+  "prompt_version": "v4",
+  "prompt_sha256": "7a6a41f176aef8863146a9ea9876eb15f89c5eac1d940fa335f0d9cfa5b6efdb",
+  "question": "TikTok banned in the US before May 2025?",
+  "window_utc": [
+    "2024-01-01T00:00:00Z",
+    "2025-01-17T00:00:00Z"
+  ],
+  "n_comments": 730
+}

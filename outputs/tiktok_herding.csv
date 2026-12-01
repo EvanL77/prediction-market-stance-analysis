@@ -1,0 +1,2 @@
+jump_day,price_change,price_before,price_after,sided_before,yes_share_before,sided_after,yes_share_after,stance_change,same_direction_as_price,z,p_value
+2025-01-09,0.15,0.515,0.665,16,0.4375,94,0.5213,0.0838,True,0.6197,0.5355

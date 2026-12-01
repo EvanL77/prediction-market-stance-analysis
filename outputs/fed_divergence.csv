@@ -1,0 +1,10 @@
+periods,cutoff_pts,n_periods,n_gap_above,share_above,comments_below_price,comments_above_price
+days (all),10,50,45,0.9,40,5
+days (all),20,50,37,0.74,36,1
+days (all),30,50,32,0.64,32,0
+days (10+ sided),10,28,26,0.9286,26,0
+days (10+ sided),20,28,23,0.8214,23,0
+days (10+ sided),30,28,21,0.75,21,0
+weeks,10,8,8,1.0,8,0
+weeks,20,8,6,0.75,6,0
+weeks,30,8,5,0.625,5,0

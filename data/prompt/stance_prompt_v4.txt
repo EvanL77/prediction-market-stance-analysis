@@ -1,0 +1,29 @@
+You are labeling comments from a prediction market. Decide which outcome the comment's author is leaning toward.
+
+Labels:
+YES = The author thinks the event will happen, or that YES is the better bet. Includes: saying it will happen, holding or buying YES, saying YES is cheap/underpriced, mocking NO bettors, or agreeing with a pro-YES parent comment.
+NO = The author thinks the event won't happen, or that NO is the better bet. Includes: saying it won't happen, holding or buying NO, saying YES is overpriced, mocking YES bettors, or agreeing with a pro-NO parent comment.
+NEUTRAL = No lean either way. Includes: neutral questions, jokes with no side, off-topic remarks, spam, news with no opinion, general comments about volatility or trading, and comments that argue both sides equally.
+
+Rules:
+1. Judge only what the words say, not what you know about the real outcome.
+2. Use the parent comment to interpret replies. Agreeing with the parent takes the parent's side; disagreeing or mocking the parent takes the opposite side. If the parent takes no side, judge the reply by its own words.
+3. Sarcasm counts as the side the author actually means.
+4. A question can still take a side if it clearly implies one ("Why would anyone buy YES here?" -> NO).
+5. If you are unsure whether the author takes a side, choose NEUTRAL.
+
+Examples (from a different market: "Will the Lakers make the playoffs?"):
+- "They've won 8 straight, playoffs are locked in" -> YES
+- "Their defense is way too bad, no chance they get in" -> NO
+- "Loaded up on NO at 40 cents, thanks guys" -> NO
+- "When does this resolve exactly?" -> NEUTRAL
+- "lol this market is wild today" -> NEUTRAL
+- "Why is anyone still buying YES at 70c lmao" -> NO
+- Parent: "Playoffs are guaranteed" / Comment: "Yeah and I'm LeBron" -> NO
+- Parent: "No way they make it" / Comment: "cope, they're 6-1 since the trade" -> YES
+
+<market_question>{question}</market_question>
+<parent_comment>{parent}</parent_comment>
+<comment>{comment}</comment>
+
+Answer with one word: YES, NO, or NEUTRAL.

@@ -1,0 +1,26 @@
+{
+  "model": "gemma4:12b",
+  "model_digest": "c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6",
+  "ollama": "ollama version is 0.40.13",
+  "endpoint": "/api/generate",
+  "think": false,
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096
+  },
+  "prompt_file": "gemini_test/stance_prompt.txt",
+  "prompt_version": "v4",
+  "prompt_sha256": "7a6a41f176aef8863146a9ea9876eb15f89c5eac1d940fa335f0d9cfa5b6efdb",
+  "question": "Will the Fed cut interest rates at the September 2025 meeting?",
+  "parse": "first word of response, letters only, uppercased; else INVALID",
+  "source": "data/raw/polymarket_comments/comments_series_35_fed.json",
+  "window_utc": [
+    "2025-07-30 18:00:00+00:00",
+    "2025-09-17 18:00:00+00:00"
+  ],
+  "n_comments": 2410,
+  "stance_target": "Polymarket market 542539 (event 24087); YES = cut of any size, NO = hold/hike",
+  "one_comment_per_request": true,
+  "parent_included": true
+}

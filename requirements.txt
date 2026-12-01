@@ -1,0 +1,9 @@
+# Python 3.10+ (tested with Python 3.11, pandas 3.0, numpy 1.26, scipy 1.17, statsmodels 0.14, matplotlib 3.7)
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+jupyter
+# only for the optional Ollama re-labeling in section 8
+requests
